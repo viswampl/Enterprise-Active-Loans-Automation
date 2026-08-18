@@ -1,0 +1,14 @@
+﻿{
+  "Name": "STATUS",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "NwiKjkm5dUOLVQeG622mzg",
+  "Reference": "I2PKGi6YikaMjzo2CVIk0g/NwiKjkm5dUOLVQeG622mzg",
+  "ParentRef": "I2PKGi6YikaMjzo2CVIk0g/Q0pqLavuOkuPa7-XbYGbxA",
+  "Created": "2026-08-14T07:27:39.2962291Z",
+  "Updated": "2026-08-14T07:27:39.2962291Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.2.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.7.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

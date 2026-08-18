@@ -1,0 +1,14 @@
+﻿{
+  "Name": "botsdna.comActiveLoans",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "fq2YgZxnM0WSXHCX4lEviA",
+  "Reference": "I2PKGi6YikaMjzo2CVIk0g/fq2YgZxnM0WSXHCX4lEviA",
+  "ParentRef": "I2PKGi6YikaMjzo2CVIk0g/1Yd9WUqyD0qaR5EoGMdnkA",
+  "Created": "2026-08-14T07:24:49.376396Z",
+  "Updated": "2026-08-14T07:24:49.376396Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.2.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.7.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

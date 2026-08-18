@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome New Tab",
+  "Type": "App",
+  "Id": "sPUBNpKgLEaLubBcADjcfQ",
+  "Reference": "I2PKGi6YikaMjzo2CVIk0g/sPUBNpKgLEaLubBcADjcfQ",
+  "Created": "2026-08-12T09:00:01.0777387Z",
+  "Updated": "2026-08-12T09:00:01.0777387Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.2.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.7.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

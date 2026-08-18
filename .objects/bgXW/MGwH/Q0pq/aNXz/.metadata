@@ -1,0 +1,14 @@
+﻿{
+  "Name": "SAPTHAGIRI GRAMIN BANK-…(1)",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "aNXz56lOHU6GXtTUFpPACA",
+  "Reference": "I2PKGi6YikaMjzo2CVIk0g/aNXz56lOHU6GXtTUFpPACA",
+  "ParentRef": "I2PKGi6YikaMjzo2CVIk0g/Q0pqLavuOkuPa7-XbYGbxA",
+  "Created": "2026-08-13T10:03:29.1278324Z",
+  "Updated": "2026-08-13T10:03:29.1278324Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.2.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.7.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

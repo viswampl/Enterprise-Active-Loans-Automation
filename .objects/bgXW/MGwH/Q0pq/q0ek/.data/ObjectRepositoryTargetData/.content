@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="yXo1Q_0iYEycvU0lXgs_Bw" Reference="I2PKGi6YikaMjzo2CVIk0g/q0ekWYbW3kaed4K5wYQA-Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="botsdna.com/ActiveLoans" DesignTimeRectangle="671, 486, 376, 26" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="[&quot;&lt;webctrl tag='TABLE' /&gt;&lt;webctrl tag='A' aaname='*-&quot; + loanCode + &quot;' /&gt;&quot;]" Guid="63d5f77e-0068-4fb2-b1dc-46527622698e" ScopeSelectorArgument="&lt;html app='chrome.exe' title='botsdna.com/ActiveLoans/' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="090893952df99bd31c02041d565e1db4.jpg" xmlns="">0iDZc1fZ65UOLddgCHSMl9w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
